@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.idea/
+
+models/
+outputs/submission.csv
+
+*.pkl
+*.pyc
+.DS_Store
+data/*.csv
